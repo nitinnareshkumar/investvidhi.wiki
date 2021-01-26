@@ -1,17 +1,17 @@
 
 
 
-High level plan
+# High level plan
 
-# step1
-## high priority- 
+## # step1
+### high priority- 
 make j2ee based code application ready - fully functional similar to old website except analyse companies functionality.
 make UI agnostic of year , expose rest api which will show last year data.
 use home page from previous site so that we can search company and see financial details in new site
 
-## low priority -add a link on company details and profit and balance sheet page so that we can go to old site if we need to see old data
+### low priority -add a link on company details and profit and balance sheet page so that we can go to old site if we need to see old data
 
-Step2# 
+## Step2
 **first automate the data insertion part - it has to be on click on button.**
 if during implementation , any manual work is identified then we need to report and design again.
 **decision - **
