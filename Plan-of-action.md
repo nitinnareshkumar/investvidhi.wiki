@@ -28,6 +28,7 @@ if during implementation , any manual work is identified then we need to report 
 * we will for now concentrate on standalone data.
 * all the calculation to calculate various columns of sales ,profit and eps table will be done in the same file which is getting data.
 * we will create a page or thymeleaf page to initiate these calls to update data, there will be button for each action and proper response will be displayed in terms of which all companies does not have on 3rd party website.
+this technical and fundamental rating along with date of analysis should be displayed on company details page 
 
 * we will continue to use profit_loss,profit_loss_banks , balance_sheet,balance_sheet_banks without any schema changes but we are going to change the logic from delete and insert to always insert new data without impact the existing data.
 
