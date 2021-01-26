@@ -20,6 +20,9 @@
 ## Step2
 * handle tracking of portfolio using quarterly results and technical factors.
 
+## step 3 
+tracking returns on the portfolio ,understand that you can add money at any point of time and returns should be adjusted accordingly. use moneycontrol for now.
+
 **first automate the data insertion part - it has to be on click on button.**
 if during implementation , any manual work is identified then we need to report and design again.
 **decision - **
