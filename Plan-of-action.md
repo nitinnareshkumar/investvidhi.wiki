@@ -5,7 +5,7 @@
 
 ## # step1
 ### high priority- 
-* make j2ee based code application ready - fully functional similar to old website except analyse companies functionality.
+* make j2ee based code application ready - fully functional similar to old website except analyse companies and already analyzed functionality.
 * make UI agnostic of year , expose rest api which will show last year data.
 * use home page from previous site so that we can search company and see financial details in new site
 * to be analyzed list -- on company details page add a button to add it to "to be analyzed list"
