@@ -8,10 +8,17 @@
 make j2ee based code application ready - fully functional similar to old website except analyse companies functionality.
 make UI agnostic of year , expose rest api which will show last year data.
 use home page from previous site so that we can search company and see financial details in new site
+to be analyzed list -- on company details page add a button to add it to "to be analyzed list"
+to be analyzed should be added to menu
+now we can go to to be analyzed list and rate that company - fundamental( 1 to 5) and technical rating (1 to 5) and long text(500 words) to capture our stand on it. On this page there should be an option to add this company to porfolio --> we need to add a page to add new fields for portfolio-- to be decide.
 
-### low priority -add a link on company details and profit and balance sheet page so that we can go to old site if we need to see old data
+### low priority -
+add a link on company details and profit and balance sheet page so that we can go to old site if we need to see old data
+
 
 ## Step2
+handle tracking of portfolio using quarterly results and technical factors.
+
 **first automate the data insertion part - it has to be on click on button.**
 if during implementation , any manual work is identified then we need to report and design again.
 **decision - **
